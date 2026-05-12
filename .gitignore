@@ -7,3 +7,34 @@
 /build
 .venv/
 *.mda.tar
+# 编译输出目录
+build/
+bin/
+
+# 临时文件
+*.o
+*.obj
+*.exe
+*.dll
+*.log
+*.pyc
+*.pyo
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# VSCode 配置文件
+.vscode/
+
+# Rust/Clippy 相关
+target/
+clippy.toml
+rustfmt.toml
+
+# Android 相关
+android/.gradle/
+android/build/
+
+# Subprojects 临时构建
+subprojects/*/build/
